@@ -4,6 +4,7 @@ from pathlib import Path
 import nltk
 import streamlit as st
 from nltk.corpus import stopwords
+from nltk.sentiment import SentimentIntensityAnalyzer
 from nltk.tokenize import word_tokenize
 
 
@@ -18,25 +19,46 @@ def load_resources():
     nltk.download("punkt", quiet=True)
     nltk.download("punkt_tab", quiet=True)
     nltk.download("stopwords", quiet=True)
+    nltk.download("vader_lexicon", quiet=True)
 
     with (MODEL_DIR / "sentiment_model.pkl").open("rb") as model_file:
         sentiment_model = pickle.load(model_file)
     with (MODEL_DIR / "meaning_model.pkl").open("rb") as model_file:
         meaning_model = pickle.load(model_file)
 
-    return sentiment_model, meaning_model, set(stopwords.words("english"))
+    return (
+        sentiment_model,
+        meaning_model,
+        set(stopwords.words("english")),
+        SentimentIntensityAnalyzer(),
+    )
 
 
-def analyze(text, sentiment_model, meaning_model, stop_words):
+def analyze(text, sentiment_model, meaning_model, stop_words, sentiment_analyzer):
     if not text.strip():
         return {"text": text, "sentiment": "Neutral", "meaning": "Unknown", "keywords": []}
 
     words = word_tokenize(text.lower())
     keywords = sorted({word for word in words if word.isalnum() and word not in stop_words})
+    meaning_vectorizer = meaning_model.named_steps["tfidfvectorizer"]
+    known_content_words = [
+        word
+        for word in words
+        if word.isalnum()
+        and word not in stop_words
+        and word in meaning_vectorizer.vocabulary_
+    ]
+    sentiment = str(sentiment_model.predict([text])[0])
+    compound = sentiment_analyzer.polarity_scores(text)["compound"]
+    if compound <= -0.4:
+        sentiment = "Negative"
+    elif compound >= 0.4:
+        sentiment = "Positive"
+
     return {
         "text": text,
-        "sentiment": str(sentiment_model.predict([text])[0]),
-        "meaning": str(meaning_model.predict([text])[0]),
+        "sentiment": sentiment,
+        "meaning": str(meaning_model.predict([text])[0]) if known_content_words else "Unknown",
         "keywords": keywords,
     }
 
@@ -59,7 +81,7 @@ st.title("Feedback Intelligence")
 st.caption("Classify sentiment, infer intent, and surface the words that matter.")
 
 try:
-    sentiment_model, meaning_model, stop_words = load_resources()
+    sentiment_model, meaning_model, stop_words, sentiment_analyzer = load_resources()
 except Exception as error:
     st.error(f"Could not load the trained models or language resources: {error}")
     st.stop()
@@ -72,7 +94,7 @@ with single_tab:
         submitted = st.form_submit_button("Analyze feedback", type="primary")
 
     if submitted:
-        result = analyze(review, sentiment_model, meaning_model, stop_words)
+        result = analyze(review, sentiment_model, meaning_model, stop_words, sentiment_analyzer)
         if not review.strip():
             st.info("Enter feedback text to analyze.")
         else:
@@ -96,7 +118,10 @@ with batch_tab:
         if not texts:
             st.info("Add at least one review, with each review on its own line.")
         else:
-            results = [analyze(text, sentiment_model, meaning_model, stop_words) for text in texts]
+            results = [
+                analyze(text, sentiment_model, meaning_model, stop_words, sentiment_analyzer)
+                for text in texts
+            ]
             st.dataframe(
                 [
                     {
@@ -107,6 +132,6 @@ with batch_tab:
                     }
                     for result in results
                 ],
-                use_container_width=True,
+                width="stretch",
                 hide_index=True,
             )
