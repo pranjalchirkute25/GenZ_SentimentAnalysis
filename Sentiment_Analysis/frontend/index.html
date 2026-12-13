@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Analysis Dashboard</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+    <meta name="description" content="AI Dashboard for Feedback Sentiment and Meaning Analysis">
+</head>
+<body>
+    <canvas id="particles-js"></canvas>
+
+    <header class="glass-nav">
+        <div class="header-content">
+            <h1>✨ AI Feedback Insights</h1>
+            <p>NLP-Powered Sentiment & Meaning Extraction</p>
+        </div>
+        <div id="api-status" class="status-indicator">
+            <span class="status-dot"></span>
+            <span class="status-text">Checking API...</span>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- Single Analysis Section -->
+        <section class="glass-card" id="single-analysis">
+            <h2>Test Single Feedback</h2>
+            <textarea id="feedbackInput" placeholder="Type user feedback here... e.g. 'This new feature is absolutely fire!'"></textarea>
+            <button id="analyzeBtn" class="btn vibrant-btn">Analyze Feedback 🚀</button>
+
+            <!-- Results Section -->
+            <div id="resultContainer" class="hidden">
+                <div class="result-grid">
+                    <div class="result-box sentiment-box">
+                        <h3>Sentiment</h3>
+                        <p id="res-sentiment">--</p>
+                    </div>
+                    <div class="result-box meaning-box">
+                        <h3>Meaning</h3>
+                        <p id="res-meaning">--</p>
+                    </div>
+                    <div class="result-box keywords-box">
+                        <h3>Keywords</h3>
+                        <p id="res-keywords">--</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bulk Testing Section -->
+        <section class="glass-card" id="bulk-analysis">
+            <h2>Batch Testing Data</h2>
+            <p>Paste multiple lines of feedback (one per line):</p>
+            <textarea id="bulkInput" placeholder="App works great&#10;It's very slow&#10;What a cool update!"></textarea>
+            <button id="bulkAnalyzeBtn" class="btn vibrant-btn">Run Batch Analysis ⚡</button>
+
+            <div class="table-container hidden" id="bulkResultContainer">
+                <table id="bulkTable">
+                    <thead>
+                        <tr>
+                            <th>Text</th>
+                            <th>Sentiment</th>
+                            <th>Meaning</th>
+                            <th>Keywords</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bulkTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

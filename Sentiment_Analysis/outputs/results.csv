@@ -1,0 +1,196 @@
+text,cleaned,sentiment
+this phone is lit,phone lit,Neutral
+this deal looks sus,deal looks sus,Neutral
+idk this app feels weird,idk app feels weird,Negative
+bruh this is so slow,bruh slow,Negative
+this product is mid,product mid,Neutral
+this feature is fire,feature fire,Neutral
+this battery is trash,battery trash,Neutral
+this app slays,app slays,Neutral
+meh it's okay,meh okay,Positive
+this is the goat product,goat product,Neutral
+i lowkey like this app,lowkey like app,Neutral
+i highkey hate this update,highkey hate update,Negative
+this app gives good vibe,app gives good vibe,Positive
+this feature is cringe,feature cringe,Neutral
+he is salty about this feature,salty feature,Neutral
+this feature is a flex,feature flex,Neutral
+this update is a glowup,update glowup,Neutral
+this app feels shady,app feels shady,Negative
+this is legit good,legit good,Positive
+this review is cap,review cap,Neutral
+this is good no cap,good cap,Positive
+bet this will work,bet work,Neutral
+i got ghosted by support,got ghosted support,Neutral
+this feature is extra,feature extra,Neutral
+this deal is snatched,deal snatched,Neutral
+this review has tea,review tea,Neutral
+spill the tea on update,spill tea update,Neutral
+i stan this app,stan app,Neutral
+this app is cancelled,app cancelled,Neutral
+this is best period,best period,Positive
+this is ok,ok,Positive
+fine it works,fine works,Positive
+wow amazing app,wow amazing app,Positive
+ugh this is bad,ugh bad,Negative
+hmm not sure,hmm sure,Positive
+nice product,nice product,Positive
+this is bad,bad,Negative
+good service,good service,Positive
+this app is slow,app slow,Negative
+this app is fast,app fast,Positive
+this app is buggy,app buggy,Neutral
+this app is smooth,app smooth,Positive
+this feels cheap,feels cheap,Positive
+this is expensive,expensive,Negative
+this is worth it,worth,Positive
+this is waste of money,waste money,Negative
+i love this app,love app,Positive
+i hate this app,hate app,Negative
+i like this feature,like feature,Neutral
+i dislike this feature,dislike feature,Neutral
+this is cool,cool,Positive
+this is boring,boring,Negative
+this app is fun,app fun,Positive
+this is annoying,annoying,Negative
+this is helpful,helpful,Neutral
+this is useless,useless,Negative
+this is great,great,Positive
+this is terrible,terrible,Negative
+this is awesome,awesome,Positive
+this is awful,awful,Negative
+this is perfect,perfect,Positive
+this is worst,worst,Negative
+this is average,average,Negative
+this is okay,okay,Positive
+this is decent,decent,Positive
+this is impressive,impressive,Positive
+this is disappointing,disappointing,Negative
+this is good but slow,good slow,Positive
+camera good battery bad,camera good battery bad,Positive
+good design but buggy,good design buggy,Positive
+fast but crashes,fast crashes,Positive
+good UI bad speed,good ui bad speed,Positive
+nice features poor support,nice features poor support,Positive
+good price bad quality,good price bad quality,Positive
+good but not great,good great,Positive
+works but laggy,works laggy,Neutral
+like UI hate ads,like ui hate ads,Negative
+love it 😍,love,Positive
+hate it 😒,hate,Negative
+okay 🙂,okay,Positive
+great 😎,great,Positive
+bad 😡,bad,Negative
+meh 😐,meh,Neutral
+wow 🤩,wow,Positive
+sad 😢,sad,Negative
+fine 😒,fine,Positive
+good 👍,good,Positive
+gr8 app,gr8 app,Neutral
+nyc feature,nyc feature,Neutral
+okk,okk,Neutral
+gud service,gud service,Neutral
+bakwas app,bakwas app,Neutral
+mast hai,mast hai,Neutral
+thik hai,thik hai,Neutral
+bekar hai,bekar hai,Neutral
+sahi hai,sahi hai,Neutral
+faltu hai,faltu hai,Neutral
+good but expensive,good expensive,Positive
+fast but buggy,fast buggy,Positive
+nice UI slow speed,nice ui slow speed,Positive
+great camera poor battery,great camera poor battery,Positive
+useful but confusing,useful confusing,Neutral
+cheap but low quality,cheap low quality,Positive
+smooth but crashes,smooth crashes,Positive
+fun but addictive,fun addictive,Positive
+easy but limited,easy limited,Positive
+cool but unnecessary,cool unnecessary,Negative
+this is dope,dope,Neutral
+this sucks,sucks,Negative
+kinda good,kinda good,Positive
+super good,super good,Positive
+totally bad,totally bad,Negative
+pretty nice,pretty nice,Positive
+barely works,barely works,Positive
+just okay,okay,Positive
+really awesome,really awesome,Positive
+extremely bad,extremely bad,Negative
+very annoying,annoying,Negative
+quite good,quite good,Positive
+quite bad,quite bad,Negative
+acceptable,acceptable,Neutral
+impressive work,impressive work,Positive
+disappointing result,disappointing result,Negative
+this product is hype,product hype,Neutral
+this launch is flop,launch flop,Neutral
+savage response by app,savage response app,Neutral
+this community is toxic,community toxic,Neutral
+this feature is clutch,feature clutch,Neutral
+this app is dead,app dead,Negative
+i am obsessed with this,obsessed,Negative
+tired of bugs,tired bugs,Negative
+this UI is clean,ui clean,Positive
+this UI is messy,ui messy,Negative
+too many features overloaded,many features overloaded,Positive
+very simple to use,simple use,Neutral
+too complicated to use,complicated use,Negative
+this app is addictive,app addictive,Neutral
+this feels risky,feels risky,Neutral
+feels safe to use,feels safe use,Positive
+looks outdated,looks outdated,Negative
+very modern design,modern design,Positive
+app has glitch,app glitch,Neutral
+app is stable,app stable,Neutral
+random crashes happen,random crashes happen,Negative
+consistent performance,consistent performance,Positive
+too much delay,much delay,Positive
+instant response,instant response,Neutral
+heavy lag in app,heavy lag app,Negative
+this app is smooth af,app smooth af,Positive
+this is buggy af,buggy af,Neutral
+meh ok experience,meh ok experience,Positive
+kinda bad performance,kinda bad performance,Negative
+kinda good app,kinda good app,Positive
+this is overhyped,overhyped,Neutral
+this is underrated,underrated,Neutral
+feature is broken,feature broken,Negative
+issue is fixed,issue fixed,Positive
+delivery delay again,delivery delay,Neutral
+delivery is fast af,delivery fast af,Positive
+this is useless af,useless af,Negative
+best ever experience,best ever experience,Positive
+worst ever app,worst ever app,Negative
+not bad at all,bad,Negative
+not good experience,good experience,Positive
+very good product,good product,Positive
+too good to use,good use,Positive
+too bad service,bad service,Negative
+had to retry many times,retry many times,Positive
+easy peasy setup,easy peasy setup,Positive
+hard pass on this app,hard pass app,Negative
+soft pass maybe later,soft pass maybe later,Positive
+this is a big win,big win,Positive
+this is a big fail,big fail,Negative
+okay fine it works,okay fine works,Positive
+still bad after update,still bad update,Negative
+much better now,much better,Positive
+no change after update,change update,Neutral
+confusing af UI,confusing af ui,Negative
+clean af design,clean af design,Positive
+low quality product,low quality product,Neutral
+high quality product,high quality product,Positive
+slow af response,slow af response,Negative
+super smooth app,super smooth app,Positive
+decent enough app,decent enough app,Positive
+barely ok experience,barely ok experience,Positive
+not worth money,worth money,Positive
+worth buying,worth buying,Positive
+regret buying this,regret buying,Neutral
+very happy with this,happy,Positive
+very sad with this,sad,Negative
+mixed feelings about this,mixed feelings,Neutral
+love UI hate bugs,love ui hate bugs,Negative
+good start but needs work,good start needs work,Positive
+bad start but improved,bad start improved,Negative
+not sure about this,sure,Positive
