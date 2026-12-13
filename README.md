@@ -1,5 +1,7 @@
 # Sentiment Analysis
 
+Live app: https://genzsentimentanalysis-6gwljmdqvkmtejwm77pcqd.streamlit.app/
+
 The Streamlit dashboard and the Flask/static app are in `Sentiment_Analysis/`.
 
 Run the Streamlit dashboard from this directory:
